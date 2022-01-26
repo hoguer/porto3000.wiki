@@ -5,6 +5,6 @@ Kriselda: Sunday (OPEN) , Tuesday (6 - 10 PM), Thursday ( 6-10 PM) and Friday(if
 
 Felix: Monday- Sunday (7- 9 PM)
 
-Michelle: Monday- Sunday (5 - 10 PM)
+Michelle: Monday- Sunday (6 - 9 PM)
 
 Ricky: 
